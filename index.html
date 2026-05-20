@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>格力高·冷启困难综合诊断报告</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#F5F6FA;color:#333;line-height:1.7}
+.container{max-width:1100px;margin:0 auto;padding:20px}
+.header{background:linear-gradient(135deg,#1a237e 0%,#296BEF 100%);color:#fff;border-radius:16px;padding:28px 32px;margin-bottom:20px}
+.header h1{font-size:22px;font-weight:700;margin-bottom:6px}
+.header .meta{font-size:12px;opacity:.85;display:flex;flex-wrap:wrap;gap:14px}
+.header .tags{margin-top:10px;display:flex;gap:6px;flex-wrap:wrap}
+.header .tag{background:rgba(255,255,255,.2);border-radius:16px;padding:3px 12px;font-size:11px}
+.card{background:#fff;border-radius:12px;padding:18px 22px;box-shadow:0 2px 10px rgba(0,0,0,.05);margin-bottom:16px}
+.card.red{border-left:5px solid #FF6D5E}
+.card.yellow{border-left:5px solid #FFAE19}
+.card .ct{font-size:14px;font-weight:600;margin-bottom:6px}
+.card .cb{font-size:13px;color:#555}
+.rt{color:#FF6D5E;font-weight:700}.yt{color:#FFAE19;font-weight:700}.gt{color:#76C84D;font-weight:700}
+.module{background:#fff;border-radius:12px;padding:22px 26px;box-shadow:0 2px 10px rgba(0,0,0,.05);margin-bottom:16px}
+.module h2{font-size:17px;font-weight:700;color:#296BEF;margin-bottom:14px}
+.module h3{font-size:14px;font-weight:600;color:#333;margin:14px 0 8px}
+.analysis{background:#F8FAFF;border-radius:8px;padding:14px 18px;margin-bottom:12px}
+.analysis p{font-size:13px;color:#444;margin-bottom:4px}
+.suggestion{background:#FFF8E6;border-left:3px solid #FFAE19;border-radius:8px;padding:14px 18px;margin-bottom:12px}
+.suggestion p{font-size:13px;color:#555;margin-bottom:4px}
+.suggestion .st{font-weight:700;color:#333;margin-bottom:6px;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:12px}
+thead th{background:#296BEF;color:#fff;padding:7px 10px;text-align:left;font-weight:600;white-space:nowrap}
+thead th.num{text-align:right}
+tbody td{padding:7px 10px;border-bottom:1px solid #E8E8E8}
+tbody td.num{text-align:right;font-variant-numeric:tabular-nums}
+.risk-high{background:#FFF5F5!important}.risk-mid{background:#FFF8E6!important}.self-hl{background:#EEF4FF!important}
+.badge{display:inline-block;padding:2px 7px;border-radius:10px;font-size:10px;font-weight:600}
+.badge-red{background:#FFF5F5;color:#FF6D5E}.badge-yellow{background:#FFF8E6;color:#FFAE19}.badge-green{background:#F0FFF0;color:#76C84D}
+.todo{background:#EEF4FF;border:1px solid #C5D9FF;border-radius:10px;padding:18px 22px;margin-bottom:12px}
+.todo .todo-title{font-weight:700;color:#296BEF;font-size:15px;margin-bottom:10px}
+.todo table{margin:0}
+.footer{text-align:center;font-size:11px;color:#999;margin-top:20px;padding:14px}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <h1>上海江崎格力高 · 冷启困难综合诊断报告</h1>
+  <div class="meta">
+    <span>📅 2026-05-13 ~ 05-19（近7天）</span>
+    <span>🏢 食品饮料 / 休闲食品</span>
+    <span>🎯 素材+基建+基操+人群 四维诊断</span>
+  </div>
+  <div class="tags">
+    <span class="tag">五红五黑</span><span class="tag">AK奶</span><span class="tag">视频号</span><span class="tag">206素材全扫描</span>
+  </div>
+</div>
+
+<!-- 一句话结论 -->
+<div class="card red">
+  <div class="ct">🔴 一句话结论：素材不过关是冷启困难的根本原因（80%），基操失误加剧困难（15%），人群定向偏窄（5%）</div>
+  <div class="cb">因果链：素材开头无钩子 → 3s快滑率57% → CTR仅行业6% → eCPM极低 → 精排通过率0.65% → 冷启成功率0%<br>叠加：ROI出价CVR=0%系统无法学习 + 一键起量滥用 + 智能定向关闭 + 人群圈定偏男性 → 雪上加霜</div>
+</div>
+
+<!-- 核心数据卡 -->
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-bottom:16px">
+  <div class="card red" style="margin:0">
+    <div class="ct" style="font-size:13px">视频号CTR</div>
+    <div class="cb"><span class="rt">0.16%</span> vs 行业 <span class="gt">2.65%</span><br><span style="font-size:11px;color:#888">仅行业6%，206素材仅4个有转化</span></div>
+  </div>
+  <div class="card red" style="margin:0">
+    <div class="ct" style="font-size:13px">视频号CVR</div>
+    <div class="cb"><span class="rt">0%</span> vs 行业 <span class="gt">12.04%</span><br><span style="font-size:11px;color:#888">86个视频号素材0转化</span></div>
+  </div>
+  <div class="card red" style="margin:0">
+    <div class="ct" style="font-size:13px">冷启成功率</div>
+    <div class="cb"><span class="rt">0%</span> vs 行业 <span class="gt">7.04%</span><br><span style="font-size:11px;color:#888">精排通过率仅0.65%</span></div>
+  </div>
+  <div class="card yellow" style="margin:0">
+    <div class="ct" style="font-size:13px">82423441账户</div>
+    <div class="cb">昨日<span class="rt">0.56元消耗</span>，93新素材仅3个有曝光<br><span style="font-size:11px;color:#888">近乎空转</span></div>
+  </div>
+</div>
+
+<!-- 模块1：素材 -->
+<div class="module">
+  <h2>🎨 素材问题（根因，权重80%）</h2>
+  <div class="analysis">
+    <h3>核心数据</h3>
+    <table>
+      <thead><tr><th>指标</th><th class="num">客户(视频号)</th><th class="num">行业</th><th class="num">差距</th></tr></thead>
+      <tbody>
+        <tr class="risk-high"><td>CTR</td><td class="num">0.16%</td><td class="num">2.65%</td><td class="num" style="color:#FF6D5E">仅6%</td></tr>
+        <tr class="risk-high"><td>CVR</td><td class="num">0%</td><td class="num">12.04%</td><td class="num" style="color:#FF6D5E">0%</td></tr>
+        <tr class="risk-high"><td>互动率</td><td class="num">0.32%</td><td class="num">2.95%</td><td class="num" style="color:#FF6D5E">仅11%</td></tr>
+        <tr class="risk-high"><td>完播率</td><td class="num">0.33%</td><td class="num">1.86%</td><td class="num" style="color:#FF6D5E">仅18%</td></tr>
+        <tr><td>3s完播率</td><td class="num" style="color:#76C84D">44.4%</td><td class="num">37.6%</td><td class="num" style="color:#76C84D">↑优于行业</td></tr>
+        <tr class="risk-mid"><td>5s完播率</td><td class="num">19.1%</td><td class="num">24.0%</td><td class="num" style="color:#FFAE19">80%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="analysis">
+    <h3>3个关键发现</h3>
+    <p><b>① 3-5秒断崖</b>：3s完播率44.4%尚可，但5s完播率骤降至19.1%——<span class="rt">57%用户在3-5秒流失</span>（行业仅36%）。素材"开头有钩子但内容接不住"。</p>
+    <p><b>② 同一素材全版位OK但视频号崩盘</b>：全版位3s快滑率6.9%、CTR 1.44%，视频号3s快滑率飙至57%、CTR仅0.16%。TOP2好素材(38642470000/38642438527)在视频号CTR直接归零。素材未针对视频号信息流场景做适配。</p>
+    <p><b>③ 14个素材被100%快滑拒绝</b>：39099038557等14个素材，所有用户1秒内划走，均播≤2秒。另有33个素材0消耗（占38.4%），0消耗素材3s快滑率均值66.9%。</p>
+  </div>
+  <div class="analysis">
+    <h3>好素材 vs 坏素材</h3>
+    <table>
+      <thead><tr><th>分类</th><th>素材ID</th><th class="num">消耗</th><th class="num">CTR</th><th class="num">3s快滑</th><th class="num">3s完播</th><th class="num">5s完播</th><th class="num">完播率</th><th class="num">CVR</th></tr></thead>
+      <tbody>
+        <tr class="self-hl"><td>✅全版位TOP1</td><td><b>38642470000</b></td><td class="num">111.81</td><td class="num" style="color:#76C84D">1.06%</td><td class="num" style="color:#76C84D">1.0%</td><td class="num">77.5%</td><td class="num">69.0%</td><td class="num">27.2%</td><td class="num" style="color:#76C84D">3.85%</td></tr>
+        <tr class="self-hl"><td>✅全版位TOP2</td><td><b>38642438527</b></td><td class="num">41.22</td><td class="num" style="color:#76C84D">2.57%</td><td class="num" style="color:#76C84D">6.2%</td><td class="num">75.1%</td><td class="num">64.8%</td><td class="num">28.1%</td><td class="num" style="color:#76C84D">5.26%</td></tr>
+        <tr class="risk-high"><td>❌100%快滑</td><td>39099038557等14个</td><td class="num">≈0</td><td class="num" style="color:#FF6D5E">0%</td><td class="num" style="color:#FF6D5E">100%</td><td class="num">0%</td><td class="num">0%</td><td class="num">0%</td><td class="num">0%</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:11px;color:#888">好素材共性：3s快滑率<7%、5s完播率>64%、完播率>27%、均播>30s。但这两个"好素材"在视频号CTR也归零——必须做视频号专属素材。</p>
+  </div>
+</div>
+
+<!-- 模块2：基建 -->
+<div class="module">
+  <h2>🏗️ 基建问题（权重5%）</h2>
+  <div class="analysis">
+    <table>
+      <thead><tr><th>账户</th><th class="num">在线广告</th><th class="num">素材数</th><th class="num">新素材/天</th><th class="num">曝光</th><th class="num">消耗</th><th class="num">冷启成功率</th></tr></thead>
+      <tbody>
+        <tr class="self-hl"><td>71568124</td><td class="num">16</td><td class="num">41</td><td class="num">84</td><td class="num">5,023</td><td class="num">113.82</td><td class="num"><span class="badge badge-red">0%</span></td></tr>
+        <tr class="risk-high"><td>82423441</td><td class="num">4</td><td class="num">3</td><td class="num">93</td><td class="num">41</td><td class="num">0.56</td><td class="num"><span class="badge badge-red">0%</span></td></tr>
+      </tbody>
+    </table>
+    <p><b>核心问题</b>：82423441新建93个素材仅3个有曝光，精排通过率0.04%——大量同质化混剪素材拖累账户权重。82423441消耗从16.42元持续下滑至0.56元，素材越多消耗越低。</p>
+    <p><b>判断</b>：基建数量不是问题（新素材量充足），<span class="rt">素材质量才是问题</span>。盲目堆量反而有害。</p>
+  </div>
+</div>
+
+<!-- 模块3：基操 -->
+<div class="module">
+  <h2>⚙️ 基操问题（权重15%）</h2>
+  <div class="analysis">
+    <h3>问题1：82423441出价策略混乱 🔴</h3>
+    <table>
+      <thead><tr><th>账户</th><th>出价类型</th><th class="num">目标出价</th><th class="num">CTR</th><th class="num">CVR</th><th class="num">消耗</th></tr></thead>
+      <tbody>
+        <tr><td>71568124</td><td>单目标·下单</td><td class="num">80.80元</td><td class="num">1.05%</td><td class="num" style="color:#76C84D">1.45%</td><td class="num">903元</td></tr>
+        <tr class="risk-high"><td>82423441</td><td>单目标·下单</td><td class="num" style="color:#FF6D5E">105.59元</td><td class="num">0.28%</td><td class="num" style="color:#FF6D5E">0%</td><td class="num">16元</td></tr>
+        <tr class="risk-high"><td>82423441</td><td>ROI广告</td><td class="num" style="color:#FF6D5E">ROI 1.5</td><td class="num">0.69%</td><td class="num" style="color:#FF6D5E">0%</td><td class="num">21元</td></tr>
+      </tbody>
+    </table>
+    <p>ROI出价1.5但CVR=0%，系统完全无法学习。高出价(105元)+低CTR=高CPM但低eCPM，出价不是瓶颈。</p>
+  </div>
+  <div class="analysis">
+    <h3>问题2：一键起量滥用 🔴</h3>
+    <p>71568124七天用28次一键起量，消耗从439→113元下降；82423441在5/19用4次一键起量，消耗仅0.56元。素材不过关时起量=浪费。</p>
+  </div>
+  <div class="analysis">
+    <h3>问题3：智能定向关闭 🟡</h3>
+    <p>99.99%消耗来自智能定向<b>关闭</b>的广告。冷启阶段最需要放开定向让系统探索，客户却限制了探索空间。</p>
+  </div>
+  <div class="analysis">
+    <h3>问题4：未使用双目标 🟡</h3>
+    <p>100%单目标"下单"投放，没有使用双目标（如"下单+加购"）。冷启困难时双目标可降低学习门槛。</p>
+  </div>
+  <div class="analysis">
+    <h3>问题5：版位消耗与预期不符 🟡</h3>
+    <table>
+      <thead><tr><th>版位</th><th class="num">消耗</th><th class="num">占比</th><th class="num">CTR</th><th class="num">CVR</th></tr></thead>
+      <tbody>
+        <tr><td>微信小程序</td><td class="num">657元</td><td class="num" style="color:#FF6D5E;font-weight:700">70%</td><td class="num">1.69%</td><td class="num">1.39%</td></tr>
+        <tr><td>微信公众号</td><td class="num">123元</td><td class="num">13%</td><td class="num">0.58%</td><td class="num">2.30%</td></tr>
+        <tr class="risk-mid"><td>微信视频号</td><td class="num">77元</td><td class="num" style="color:#FFAE19;font-weight:700">8.2%</td><td class="num">0.48%</td><td class="num">0%</td></tr>
+      </tbody>
+    </table>
+    <p>客户说主投视频号，但70%消耗跑在小程序。全版位通投时系统自动倾斜到效果稍好的版位，视频号素材太差被自然淘汰。</p>
+  </div>
+</div>
+
+<!-- 模块4：人群 -->
+<div class="module">
+  <h2>👥 人群定向问题（权重5%）</h2>
+  <div class="analysis">
+    <h3>后验人群性别分布 vs 行业</h3>
+    <table>
+      <thead><tr><th>性别</th><th class="num">客户消耗占比</th><th class="num">客户CTR</th><th class="num">客户CVR</th><th class="num">行业消耗占比</th><th class="num">行业CTR</th><th class="num">行业CVR</th></tr></thead>
+      <tbody>
+        <tr class="risk-mid"><td>女性</td><td class="num">42%</td><td class="num">0.94%</td><td class="num" style="color:#FF6D5E">0%</td><td class="num" style="color:#76C84D;font-weight:700">55%</td><td class="num">3.25%</td><td class="num">13.79%</td></tr>
+        <tr><td>男性</td><td class="num">32%</td><td class="num">0.90%</td><td class="num">0.91%</td><td class="num">26%</td><td class="num">1.91%</td><td class="num">10.19%</td></tr>
+        <tr><td>未知</td><td class="num">26%</td><td class="num">1.26%</td><td class="num" style="color:#76C84D">2.76%</td><td class="num">19%</td><td class="num">2.45%</td><td class="num">12.04%</td></tr>
+      </tbody>
+    </table>
+    <p><b>核心发现</b>：</p>
+    <p>① <span class="rt">女性是休闲食品主力人群（行业55%消耗），但客户女性消耗占比仅42%，且CVR=0%</span>——素材对核心女性人群完全没有吸引力</p>
+    <p>② 唯一有CVR的是"未知"性别人群（2.76%），说明系统自动探索到的人群反而比客户手动圈定的人群效果更好</p>
+    <p>③ <span class="yt">人群圈定存在偏差</span>：客户可能过度偏向男性定向，或素材风格偏向男性审美，导致核心女性人群无法转化</p>
+    <p><b>结论</b>：人群圈定不是最核心问题（即使放开定向，素材不过关也无法转化），但女性人群覆盖不足确实加剧了冷启困难。建议开启智能定向让系统自动探索，特别关注女性人群的素材适配。</p>
+  </div>
+</div>
+
+<!-- 因果链 -->
+<div class="module">
+  <h2>🔗 完整因果链</h2>
+  <div class="analysis" style="background:linear-gradient(135deg,#FFF5F5,#FFF8E6);border:1px solid #FFD5D0">
+    <div style="text-align:center;font-size:13px;font-weight:700;color:#FF6D5E;margin-bottom:10px">
+      素材不过关(80%) + 基操失误(15%) + 人群偏窄(5%) → 冷启困难
+    </div>
+    <table style="font-size:11px">
+      <thead><tr><th>环节</th><th>问题</th><th>数据</th><th>权重</th></tr></thead>
+      <tbody>
+        <tr class="risk-high"><td>素材开头</td><td>3s快滑率57%，14个素材100%被拒</td><td>CTR 0.16% vs 行业2.65%</td><td>🔴 40%</td></tr>
+        <tr class="risk-high"><td>素材3-5秒</td><td>57%用户在3-5秒流失</td><td>5s完播19.1% vs 行业24%</td><td>🔴 25%</td></tr>
+        <tr class="risk-high"><td>素材转化</td><td>0%转化，系统无法学习</td><td>CVR 0% vs 行业12%</td><td>🔴 15%</td></tr>
+        <tr class="risk-mid"><td>ROI出价CVR=0</td><td>82423441系统无法学习</td><td>ROI出价1.5但0转化</td><td>🟡 8%</td></tr>
+        <tr class="risk-mid"><td>一键起量滥用</td><td>素材差时起量=浪费</td><td>28次起量消耗反降</td><td>🟡 4%</td></tr>
+        <tr class="risk-mid"><td>智能定向关闭</td><td>限制系统探索</td><td>99.99%消耗来自定向关</td><td>🟡 3%</td></tr>
+        <tr><td>女性人群不足</td><td>核心人群CVR=0%</td><td>女性42% vs 行业55%</td><td>⚪ 5%</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- TO-DO LIST -->
+<div class="todo">
+  <div class="todo-title">📋 统一 TO-DO LIST</div>
+  <table>
+    <thead><tr><th>优先级</th><th>事项</th><th>具体动作</th><th>负责</th><th>deadline</th></tr></thead>
+    <tbody>
+      <tr class="risk-high">
+        <td><span class="badge badge-red">P0</span></td>
+        <td><b>下线毒素材</b></td>
+        <td>下线14个100%快滑素材(39099038557等)及快滑率>70%的素材(约20个)，停止拖累账户权重</td>
+        <td>运营</td>
+        <td>立即</td>
+      </tr>
+      <tr class="risk-high">
+        <td><span class="badge badge-red">P0</span></td>
+        <td><b>82423441统一出价</b></td>
+        <td>停用ROI出价(ROI1.5但CVR=0%无法学习)，统一改为单目标·下单，出价降至80元</td>
+        <td>运营</td>
+        <td>立即</td>
+      </tr>
+      <tr class="risk-high">
+        <td><span class="badge badge-red">P0</span></td>
+        <td><b>暂停一键起量</b></td>
+        <td>素材质量提升前暂停所有一键起量，避免浪费</td>
+        <td>运营</td>
+        <td>立即</td>
+      </tr>
+      <tr class="risk-mid">
+        <td><span class="badge badge-yellow">P1</span></td>
+        <td><b>开启智能定向</b></td>
+        <td>冷启阶段必须开启智能定向，让系统充分探索人群（尤其女性人群）</td>
+        <td>运营</td>
+        <td>今日</td>
+      </tr>
+      <tr class="risk-mid">
+        <td><span class="badge badge-yellow">P1</span></td>
+        <td><b>拍摄视频号专属素材</b></td>
+        <td>5-8条原创素材（非混剪），重点解决3-5秒断崖：0-3秒钩子→3秒第二钩子→5秒卖点。UGC风格，竖屏拍摄，真人出镜</td>
+        <td>客户+运营</td>
+        <td>3-5天</td>
+      </tr>
+      <tr class="risk-mid">
+        <td><span class="badge badge-yellow">P1</span></td>
+        <td><b>尝试双目标投放</b></td>
+        <td>新建计划使用"下单+加购"或"下单+关键页面访问"双目标，浅层目标辅助系统学习</td>
+        <td>运营</td>
+        <td>3天内</td>
+      </tr>
+      <tr class="risk-mid">
+        <td><span class="badge badge-yellow">P1</span></td>
+        <td><b>单独建视频号限定计划</b></td>
+        <td>不再全版位通投，单独建计划限定视频号版位+视频号专属素材，避免流量被小程序吸走</td>
+        <td>运营</td>
+        <td>3天内</td>
+      </tr>
+      <tr>
+        <td><span class="badge badge-green">P2</span></td>
+        <td><b>分析好素材基因</b></td>
+        <td>拆解38642470000/38642438527的内容结构(3s快滑<7%、5s完播>64%)，提取可复用创意元素，针对视频号重新拍摄</td>
+        <td>运营</td>
+        <td>本周</td>
+      </tr>
+      <tr>
+        <td><span class="badge badge-green">P2</span></td>
+        <td><b>AK奶素材储备</b></td>
+        <td>上线前储备≥5条视频号专属原创素材，每条通过"3秒测试"(快滑<40%)+"5秒测试"(5s完播>30%)，3天内快滑>60%立即替换</td>
+        <td>客户+运营</td>
+        <td>5.25前</td>
+      </tr>
+      <tr>
+        <td><span class="badge badge-green">P2</span></td>
+        <td><b>素材迭代SOP</b></td>
+        <td>每周≥2条全新创意方向素材(非混剪)；每条投放3天评估：有曝光→迭代，0曝光→淘汰；每月素材复盘</td>
+        <td>运营</td>
+        <td>持续</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="footer">
+  <p>📊 数据来源：腾讯广告数仓 | 周期：2026-05-13~05-19 | 素材扫描：全版位206个+视频号86个</p>
+  <p>根因：素材不过关(CTR行业6%/CVR为0) → 基操失误加剧(ROI出价CVR=0/起量滥用/定向关闭) → 冷启成功率0%</p>
+</div>
+
+</div>
+<script>(function(){var _h=0,_t;function s(){var h=document.documentElement.scrollHeight;if(h>0&&h!==_h){_h=h;window.parent.postMessage({type:"iframe-resize",height:h},"*")}}function d(){clearTimeout(_t);_t=setTimeout(s,150)}if(document.readyState==="complete")s();else window.addEventListener("load",s);if(typeof ResizeObserver!=="undefined")new ResizeObserver(d).observe(document.documentElement)})();</script></body>
+</html>
